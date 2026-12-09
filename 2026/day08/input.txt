@@ -1,0 +1,3 @@
+Seed: krdhjtcf
+Password start: 100
+Password length: 16
